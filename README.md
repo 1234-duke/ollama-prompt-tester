@@ -1,19 +1,19 @@
-# 🧪 ollama-prompt-tester
+#  Ollama-prompt-tester
 
 > Test how prompt changes affect output quality across Llama, Mistral and Phi3 — fully local, no API keys
 
 ---
 
-## 📌 What This Project Does
+##  What This Project Does
 
 - Runs 3 local AI models on identical prompt variations
 - Measures response time, output length, and semantic similarity per model
 - Produces a visual comparison dashboard with 3 charts
 - Documents real tradeoffs to guide model and prompt selection
 
----
 
-## 🤖 Models Tested
+
+##  Models Tested
 
 | Model | Size | Parameters |
 |-------|------|------------|
@@ -23,7 +23,7 @@
 
 ---
 
-## 📊 Results
+##  Results
 
 | Model | Avg Response Time | Avg Output Length | Similarity Score |
 |-------|------------------|-------------------|-----------------|
@@ -38,7 +38,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - [Ollama](https://ollama.com) — local LLM runner
 - Python — runner, scorer, and dashboard scripts
@@ -47,7 +47,7 @@
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ### 1. Install Ollama and pull models
 ```bash
@@ -78,7 +78,7 @@ python dashboard.py
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ollama-prompt-tester/
@@ -92,7 +92,7 @@ ollama-prompt-tester/
 
 ---
 
-## 💡 Example Prompts
+##  Example Prompts
 
 ```
 Explain recursion
